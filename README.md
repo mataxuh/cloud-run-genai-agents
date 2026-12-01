@@ -18,8 +18,8 @@ The agents follow three Google Cloud codelabs. See the [Build Notes](docs/AI_Cof
 ### ☕ [Task 1: Coffee Barista Agent](./task1-coffee-barista/)
 * **Focus:** Customer-facing agent with menu RAG capabilities.
 * **Tech:** Google ADK, Gemini API, Streamlit UI, Cloud Run.
-* **The live services were shut down to avoid cloud costs.
-* **Demo video:https://youtu.be/OJp-zC0gLdM?si=XdWOUaGr0VtTXphc
+* **The** live services were shut down to avoid cloud costs.
+* **Demo video:** https://youtu.be/OJp-zC0gLdM?si=XdWOUaGr0VtTXphc
 
 <p align="center">
   <img src="assets/task1-barista%20agent%20image.png" alt="Barista Agent" width="45%" />
