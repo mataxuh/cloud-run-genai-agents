@@ -19,7 +19,6 @@ The agents follow three Google Cloud codelabs. See the [Build Notes](docs/AI_Cof
 * **Focus:** Customer-facing agent with menu RAG capabilities.
 * **Tech:** Google ADK, Gemini API, Streamlit UI, Cloud Run.
 * **The** live services were shut down to avoid cloud costs.
-* **> Demo videos: [AI Coffee Shop EcoSystem playlist](https://www.youtube.com/playlist?list=PLduyNuVIcABo). To redeploy, follow the Build Notes in `docs/`.
 
 <p align="center">
   <img src="assets/task1-barista%20agent%20image.png" alt="Barista Agent" width="45%" />
@@ -31,6 +30,7 @@ The agents follow three Google Cloud codelabs. See the [Build Notes](docs/AI_Cof
 ### 📊 [Task 2: Data & Analytics Agent](./task2-gemma-mcp/)
 * **Focus:** Model Context Protocol (MCP) data agent integration.
 * **Tech:** Gemma4, BigQuery MCP server, Google ADK, Cloud Run.
+* **The** live services were shut down to avoid cloud costs.
 
 <p align="center">
   <img src="assets/task2-gemma4-agent.png" alt="Gemma Agent" width="45%" />
@@ -42,6 +42,7 @@ The agents follow three Google Cloud codelabs. See the [Build Notes](docs/AI_Cof
 ### 💼 [Task 3: Manager Assistant Agent](./task3-manager-assistant/)
 * **Focus:** Operational productivity assistant executing python code in sandboxed environments and managing Google Sheets.
 * **Tech:** Google ADK, Python 3.11, Google Sheets API, IAM Service Accounts, Cloud Run Sandboxes.
+* **The** live services were shut down to avoid cloud costs.
 
 <p align="center">
   <img src="assets/task3-shopmonior-agant.png" alt="Shop Monitor Agent" width="30%" />
