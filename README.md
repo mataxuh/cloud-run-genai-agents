@@ -1,5 +1,7 @@
 # Google Cloud Run GenAI Agent Suite
 
+This repository contains a full multi-agent ecosystem built on Google Cloud Run, showcasing the full lifecycle of AI agents evolving from basic deployment to professional multi-agent orchestration for a coffee shop business.
+
 Built during Cohort 3 of the Google Cloud Gen AI Academy APAC 2026, Accelerate AI with Cloud Run program (Aug '26 - Sep '26).
 
 > **Live demos retired.** The three agents were deployed on Google Cloud Run during the Accelerate AI with Cloud Run labs (Cohort 3). The live services were shut down to avoid cloud costs.
@@ -7,7 +9,6 @@ Built during Cohort 3 of the Google Cloud Gen AI Academy APAC 2026, Accelerate A
 
 The agents follow three Google Cloud codelabs. See the [Build Notes](docs/AI_Coffee_Shop_Ecosystem_Build_Notes.pdf) for what I built, changed and tested.
 
-This repository contains a full multi-agent ecosystem built on Google Cloud Run, showcasing the full lifecycle of AI agents evolving from basic deployment to professional multi-agent orchestration for a coffee shop business.
 
 ---
 
