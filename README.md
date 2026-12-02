@@ -9,6 +9,16 @@ Built during Cohort 3 of the Google Cloud Gen AI Academy APAC 2026, Accelerate A
 
 The agents follow three Google Cloud codelabs. See the [Build Notes](docs/AI_Coffee_Shop_Ecosystem_Build_Notes.pdf) for what I built, changed and tested.
 
+## 🎬 Demo Videos
+
+Click a thumbnail to watch the demo on YouTube (unlisted).
+
+| Coffee Barista (RAG) | Manager Assistant | Data Agent (Gemma 4 + BigQuery MCP) |
+| :---: | :---: | :---: |
+| [![Barista demo](https://img.youtube.com/vi/OJp-zC0gLdM/hqdefault.jpg)](https://youtu.be/OJp-zC0gLdM) | [![Manager demo](https://img.youtube.com/vi/Hz1_GDykozw/hqdefault.jpg)](https://youtu.be/Hz1_GDykozw) | [![Data Agent demo](https://img.youtube.com/vi/nMmMtPbwoUg/hqdefault.jpg)](https://youtu.be/nMmMtPbwoUg) |
+
+Prefer one link? Here is the full [playlist](https://www.youtube.com/playlist?list=PLduyNuVIcABo).
+
 ---
 
 ## 📂 Repository Structure & Project Showcase
